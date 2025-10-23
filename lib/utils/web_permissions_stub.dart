@@ -1,0 +1,1 @@
+Future<void> requestAudioPermission() async {}
